@@ -4,111 +4,111 @@
 ;===============================================================================
 ;Hotkey
 ;===============================================================================
-;click
-<^m::Click "Left"
-sc070::Click "Left"
-<^sc033::Click "Right"
-<^.::Click "Right"
-AppsKey::Click "Right"
+; ;click
+; <^m::Click "Left"
+; sc070::Click "Left"
+; <^sc033::Click "Right"
+; <^.::Click "Right"
+; AppsKey::Click "Right"
 
-;Enter
-<+Space::SendInput "{Enter}"
-<+<^Space::SendInput "{LControl down}{Space}"
-sc07B & Space::SendInput "{Enter}"
+; ;Enter
+; <+Space::SendInput "{Enter}"
+; <+<^Space::SendInput "{LControl down}{Space}"
+; sc07B & Space::SendInput "{Enter}"
 
-;BackSpace
-sc028::BackSpace
+; ;BackSpace
+; sc028::BackSpace
 
-;Delete
-]::Delete
+; ;Delete
+; ]::Delete
 
-;Escape
-sc029::Escape
-[::Escape
+; ;Escape
+; sc029::Escape
+; [::Escape
 
-;Cursor
-<+i::SendInput "{Up}"
-<+j::SendInput "{Left}"
-<+k::SendInput "{Down}"
-<+l::SendInput "{Right}"
-<+<^i::SendInput "{LControl Down}{Up}"
-<+<^j::SendInput "{LControl Down}{Left}"
-<+<^k::SendInput "{LControl Down}{Down}"
-<+<^l::SendInput "{LControl Down}{Right}"
-<+<^u::SendInput "{PgUp}"
-<+<^o::SendInput "{PgDn}"
-<+<!i::SendInput "{LAlt Down}{Up}"
-<+<!j::SendInput "{LAlt Down}{Left}"
-<+<!k::SendInput "{LAlt Down}{Down}"
-<+<!l::SendInput "{LAlt Down}{Right}"
-<+<!u::SendInput "{LAlt Down}{PgUp}"
-<+<!o::SendInput "{LAlt Down}{PgDn}"
-<+<^<!i::SendInput "{LControl Down}{LAlt Down}{Up}"
-<+<^<!j::SendInput "{LControl Down}{LAlt Down}{Left}"
-<+<^<!k::SendInput "{LControl Down}{LAlt Down}{Down}"
-<+<^<!l::SendInput "{LControl Down}{LAlt Down}{Right}"
-<+<^<!u::SendInput "{LControl Down}{LAlt Down}{PgUp}"
-<+<^<!o::SendInput "{LControl Down}{LAlt Down}{PgDn}"
-<+>+i::SendInput "{Shift Down}{Up}"
-<+>+j::SendInput "{Shift Down}{Left}"
-<+>+k::SendInput "{Shift Down}{Down}"
-<+>+l::SendInput "{Shift Down}{Right}"
-<+>+<^i::SendInput "{Shift Down}{LControl Down}{Up}"
-<+>+<^j::SendInput "{Shift Down}{LControl Down}{Left}"
-<+>+<^k::SendInput "{Shift Down}{LControl Down}{Down}"
-<+>+<^l::SendInput "{Shift Down}{LControl Down}{Right}"
-<+>+<!i::SendInput "{Shift Down}{LAlt Down}{Up}"
-<+>+<!j::SendInput "{Shift Down}{LAlt Down}{Left}"
-<+>+<!k::SendInput "{Shift Down}{LAlt Down}{Down}"
-<+>+<!l::SendInput "{Shift Down}{LAlt Down}{Right}"
-<+>+<^<!i::SendInput "{Shift Down}{LControl Down}{LAlt Down}{Up}"
-<+>+<^<!j::SendInput "{Shift Down}{LControl Down}{LAlt Down}{Left}"
-<+>+<^<!k::SendInput "{Shift Down}{LControl Down}{LAlt Down}{Down}"
-<+>+<^<!l::SendInput "{Shift Down}{LControl Down}{LAlt Down}{Right}"
-sc07B & i::Up
-sc07B & j::Left
-sc07B & k::Down
-sc07B & l::Right
+; ;Cursor
+; <+i::SendInput "{Up}"
+; <+j::SendInput "{Left}"
+; <+k::SendInput "{Down}"
+; <+l::SendInput "{Right}"
+; <+<^i::SendInput "{LControl Down}{Up}"
+; <+<^j::SendInput "{LControl Down}{Left}"
+; <+<^k::SendInput "{LControl Down}{Down}"
+; <+<^l::SendInput "{LControl Down}{Right}"
+; <+<^u::SendInput "{PgUp}"
+; <+<^o::SendInput "{PgDn}"
+; <+<!i::SendInput "{LAlt Down}{Up}"
+; <+<!j::SendInput "{LAlt Down}{Left}"
+; <+<!k::SendInput "{LAlt Down}{Down}"
+; <+<!l::SendInput "{LAlt Down}{Right}"
+; <+<!u::SendInput "{LAlt Down}{PgUp}"
+; <+<!o::SendInput "{LAlt Down}{PgDn}"
+; <+<^<!i::SendInput "{LControl Down}{LAlt Down}{Up}"
+; <+<^<!j::SendInput "{LControl Down}{LAlt Down}{Left}"
+; <+<^<!k::SendInput "{LControl Down}{LAlt Down}{Down}"
+; <+<^<!l::SendInput "{LControl Down}{LAlt Down}{Right}"
+; <+<^<!u::SendInput "{LControl Down}{LAlt Down}{PgUp}"
+; <+<^<!o::SendInput "{LControl Down}{LAlt Down}{PgDn}"
+; <+>+i::SendInput "{Shift Down}{Up}"
+; <+>+j::SendInput "{Shift Down}{Left}"
+; <+>+k::SendInput "{Shift Down}{Down}"
+; <+>+l::SendInput "{Shift Down}{Right}"
+; <+>+<^i::SendInput "{Shift Down}{LControl Down}{Up}"
+; <+>+<^j::SendInput "{Shift Down}{LControl Down}{Left}"
+; <+>+<^k::SendInput "{Shift Down}{LControl Down}{Down}"
+; <+>+<^l::SendInput "{Shift Down}{LControl Down}{Right}"
+; <+>+<!i::SendInput "{Shift Down}{LAlt Down}{Up}"
+; <+>+<!j::SendInput "{Shift Down}{LAlt Down}{Left}"
+; <+>+<!k::SendInput "{Shift Down}{LAlt Down}{Down}"
+; <+>+<!l::SendInput "{Shift Down}{LAlt Down}{Right}"
+; <+>+<^<!i::SendInput "{Shift Down}{LControl Down}{LAlt Down}{Up}"
+; <+>+<^<!j::SendInput "{Shift Down}{LControl Down}{LAlt Down}{Left}"
+; <+>+<^<!k::SendInput "{Shift Down}{LControl Down}{LAlt Down}{Down}"
+; <+>+<^<!l::SendInput "{Shift Down}{LControl Down}{LAlt Down}{Right}"
+; sc07B & i::Up
+; sc07B & j::Left
+; sc07B & k::Down
+; sc07B & l::Right
 
-;IME on
-$1::send_input_toggled_by_space("1", "!")
-$2::send_input_toggled_by_space("2", "`"")
-$3::send_input_toggled_by_space("3", "#")
-$4::send_input_toggled_by_space("4", "$")
-$5::send_input_toggled_by_space("5", "%")
-$6::send_input_toggled_by_space("6", "&")
-$7::send_input_toggled_by_space("7", "'")
-$8::send_input_toggled_by_space("8", "(")
-$9::send_input_toggled_by_space("9", ")")
-$0::send_input_toggled_by_space("0", "")
-$@::send_input_toggled_by_space("@", "")
+; ;IME on
+; $1::send_input_toggled_by_space("1", "!")
+; $2::send_input_toggled_by_space("2", "`"")
+; $3::send_input_toggled_by_space("3", "#")
+; $4::send_input_toggled_by_space("4", "$")
+; $5::send_input_toggled_by_space("5", "%")
+; $6::send_input_toggled_by_space("6", "&")
+; $7::send_input_toggled_by_space("7", "'")
+; $8::send_input_toggled_by_space("8", "(")
+; $9::send_input_toggled_by_space("9", ")")
+; $0::send_input_toggled_by_space("0", "")
+; $@::send_input_toggled_by_space("@", "")
 
-;x
-<+x::SendInput "{Text}x"
+; ;x
+; <+x::SendInput "{Text}x"
 
-;Backslash
-<+/::SendInput "{\}"
+; ;Backslash
+; <+/::SendInput "{\}"
 
-;Hyphen
-sc027::send_input_toggled_by_space("-", "{+}")
+; ;Hyphen
+; sc027::send_input_toggled_by_space("-", "{+}")
 
-;: or *
-<+sc028::send_input_toggled_by_space(":", "*")
+; ;: or *
+; <+sc028::send_input_toggled_by_space(":", "*")
 
-;; or =
-<+sc027::send_input_toggled_by_space(";", "=")
+; ;; or =
+; <+sc027::send_input_toggled_by_space(";", "=")
 
-;Alt Tab
-sc07B & Tab::AltTab
+; ;Alt Tab
+; sc07B & Tab::AltTab
 
-;Function
-<+r::SendInput "{F2}"
+; ;Function
+; <+r::SendInput "{F2}"
 
-;Window size
-#<+i::SendInput "{LWin Down}{Up}"
-#<+j::SendInput "{LWin Down}{Left}"
-#<+k::SendInput "{LWin Down}{Down}"
-#<+l::SendInput "{LWin Down}{Right}"
+; ;Window size
+; #<+i::SendInput "{LWin Down}{Up}"
+; #<+j::SendInput "{LWin Down}{Left}"
+; #<+k::SendInput "{LWin Down}{Down}"
+; #<+l::SendInput "{LWin Down}{Right}"
 
 ;snippet select window
 sc079::{
